@@ -1,5 +1,5 @@
 **YouTube Watch History Tracker**
-What It Does
+What It Does:
 Tracks YouTube videos you watch, showing titles, thumbnails, watch counts, and first-watch dates.
 
 **Installation (5 minutes)**
